@@ -3,6 +3,23 @@
 All notable changes to this module are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.5] - 2026-12-11
+
+### Changed
+- Mermaid 12.3.0 → 12.4.1 in the bundle. The flow model's `getDiagramFromText` round-trip
+  tests and the production webpack build pass on it unchanged. `npm audit` reports no
+  vulnerabilities.
+- README lists `sandbox` as an accepted `securityLevel` (the code already accepted it).
+
+### Added
+- Component tests for `MermaidChart` that render it with the real Mermaid and DOMPurify under
+  jsdom: valid definition, parse error box and cleared render area, `showError` off, empty
+  definition, unknown `securityLevel` treated as strict, a `click ... call` directive bound
+  under `loose` and not under `strict`, and the zoom buttons writing `zoomLevel`.
+  Build only: jsdom 31.1.0 and `@types/react-dom` 18.3.7 as dev dependencies.
+- `docs/TESTING.md` with the action inventory. No action has a real-gateway or Designer test
+  yet, so every row is listed as uncovered.
+
 ## [0.3.4] - 2026-11-25
 
 ### Changed

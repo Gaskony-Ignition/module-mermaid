@@ -39,7 +39,7 @@ The demo project's screens meet WCAG 2.1 AA except for limits in Perspective its
 
 ## How to use it
 
-1. Install `MermaidChart-0.3.4.modl` from **Platform > Modules > Install or Upgrade Module**, and accept its certificate and licence. Uninstall Cognidata's Mermaid Chart first if it is present.
+1. Install `MermaidChart-0.3.5.modl` from **Platform > Modules > Install or Upgrade Module**, and accept its certificate and licence. Uninstall Cognidata's Mermaid Chart first if it is present.
 2. In the Designer, open a Perspective view and drag **Mermaid Chart** from the component palette (category *Mermaid Chart*).
 3. Set `props.definition`, for example:
 
@@ -75,7 +75,7 @@ What round-trips: nodes, labels (including markdown), shapes, edges with their l
 | --- | --- | --- | --- |
 | `definition` | string | a sample flowchart | Mermaid source text |
 | `theme` | string | `default` | Mermaid theme |
-| `securityLevel` | string | `strict` | Mermaid security level; keep `strict` for definitions from untrusted sources |
+| `securityLevel` | string | `strict` | `strict`, `antiscript`, `loose` or `sandbox`; keep `strict` for definitions from untrusted sources |
 | `showError` | boolean | `true` | Show parse and render errors in the component |
 | `fitMode` | string | `contain` | `contain`, `width`, `height` or `none` |
 | `padding` | number | `8` | Pixels kept clear around the fitted diagram |

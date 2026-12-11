@@ -44,5 +44,7 @@ cd web-ui && npm run typecheck && npm test      # frontend only
   a script value the component had to clamp — never for an auto-fit (mount, resize, definition
   change, Reset), gated by `suppressZoomWrite` in `MermaidChart.tsx`. The component ignores the
   echo of its own writes through `pendingZoomEchoes`.
+- `MermaidChart.test.tsx` runs under jsdom, not happy-dom: DOMPurify in happy-dom drops the `<svg>` root,
+  so strict renders come back empty. jsdom has no `getBBox` or `ResizeObserver`; the test supplies both.
 - Editing `license.html` changes the licence hash and sends an installed gateway to the
   licence-acceptance screen on next start.

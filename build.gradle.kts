@@ -3,7 +3,7 @@ plugins {
     id("io.ia.sdk.modl") version "0.5.0"
 }
 
-version = "0.3.4"
+version = "0.3.5"
 group = "com.gaskony"
 
 allprojects {
