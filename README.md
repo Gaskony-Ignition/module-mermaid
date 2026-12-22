@@ -2,6 +2,8 @@
 
 An Ignition 8.3 Perspective component that draws a [Mermaid](https://mermaid.js.org) diagram from a text definition, with zoom, pan and SVG download, and no network access.
 
+> **No longer maintained (23/12/2026).** This repository is archived. 0.3.4 is the last release; it gets no further fixes, including security updates to the bundled Mermaid and DOMPurify libraries. The code stays here under its MIT licence for anyone who wants to fork it.
+
 > **Not an Inductive Automation product, and not supported by Inductive Automation.** Independent work, largely built with AI tools and tested for one purpose on a limited subset of gateway versions and platforms. Take the ideas; fork and review it before it goes near production. Feedback is welcome in Issues; improvements are made where possible, but no support is guaranteed. [NOTICE.md](NOTICE.md) says more.
 
 This is a fork of Cognidata Mermaid Chart 1.0.0 (MIT, <https://cognidata.org>), rebuilt for Ignition 8.3. It is not affiliated with or supported by Cognidata. The property names are unchanged, so [Cognidata's documentation](https://github.com/smallcuber/cognidata-mermaid-docs) for properties and interaction still applies.
@@ -39,7 +41,7 @@ The demo project's screens meet WCAG 2.1 AA except for limits in Perspective its
 
 ## How to use it
 
-1. Install `MermaidChart-0.3.5.modl` from **Platform > Modules > Install or Upgrade Module**, and accept its certificate and licence. Uninstall Cognidata's Mermaid Chart first if it is present.
+1. Install `MermaidChart-0.3.4.modl` from **Platform > Modules > Install or Upgrade Module**, and accept its certificate and licence. Uninstall Cognidata's Mermaid Chart first if it is present.
 2. In the Designer, open a Perspective view and drag **Mermaid Chart** from the component palette (category *Mermaid Chart*).
 3. Set `props.definition`, for example:
 
