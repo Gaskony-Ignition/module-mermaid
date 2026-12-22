@@ -12,7 +12,7 @@ const fixture = require('./fixture');
   await withGateway({
     projects,
     fn: async (url) => {
-      const r = spawnSync(process.execPath, ['--test', '--test-concurrency=1', path.join(__dirname, 'perspective.test.js')], {
+      const r = spawnSync(process.execPath, ['--test', '--test-concurrency=1', ...(process.env.TEST_PATTERN ? ['--test-name-pattern', process.env.TEST_PATTERN] : []), path.join(__dirname, 'perspective.test.js')], {
         stdio: 'inherit',
         env: { ...process.env, GATEWAY_URL: url, EDITION: 'standard' },
       });

@@ -3,6 +3,14 @@
 All notable changes to this module are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.6] - 2026-12-22
+
+### Fixed
+- `zoomLevel` could end one thousandth behind the view after a button zoom: the write of the
+  final animation frame (1.25) was skipped as a duplicate of the previous frame's value (1.249),
+  so a bound `zoomLevel` read 1.249 while the component showed 125 %. Found by the Perspective
+  end-to-end test `Set zoomLevel`.
+
 ## [0.3.5] - 2026-12-11
 
 ### Changed

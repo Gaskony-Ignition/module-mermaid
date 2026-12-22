@@ -326,7 +326,9 @@ export class MermaidChart extends React.Component<Props, MermaidChartState> {
       return;
     }
     const rounded = roundScale(scale);
-    if (Math.abs(rounded - this.props.props.zoomLevel) <= 0.001) {
+    // Both sides are on the 0.001 grid: compare exactly. A tolerance of 0.001 swallows the last
+    // animation frame (1.25 against a stale 1.249) and leaves zoomLevel a step behind the view.
+    if (rounded === roundScale(this.props.props.zoomLevel)) {
       return;
     }
     this.pendingZoomEchoes.add(rounded);
