@@ -5,13 +5,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const fs = require('node:fs');
-const { chromium } = (() => {
-  for (const c of ['playwright', ...fs.readdirSync('/Home-Claude').filter((d) => /toolkit/.test(d))
-    .map((d) => `/Home-Claude/${d}/plugins/ignition/skills/verify-view/tool/node_modules/playwright`)]) {
-    try { return require(c); } catch (_) { /* next */ }
-  }
-  throw new Error('playwright not found');
-})();
+const { chromium } = require('playwright');
 
 const GW = process.env.GATEWAY_URL;
 const EDITION = process.env.EDITION || 'standard';
